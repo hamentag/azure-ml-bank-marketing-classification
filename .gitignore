@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+batch_output/
+__pycache__/
+.venv/
+venv/
